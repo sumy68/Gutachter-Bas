@@ -167,6 +167,7 @@ export function footer({ home = true } = {}) {
       <nav class="fuss__recht" aria-label="Rechtliches">
         <a href="/impressum">Impressum</a>
         <a href="/datenschutz">Datenschutz</a>
+        <span class="nw">Website by <a href="https://smyagency.de" target="_blank" rel="noopener">SMY Agency</a></span>
       </nav>
     </div>
   </div>

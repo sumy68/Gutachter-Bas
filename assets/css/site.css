@@ -97,6 +97,7 @@ main{overflow-x:clip}
 /* Mobiles Menü: Fullscreen-Overlay unter dem sichtbaren Header, gestaffelte Einblendung */
 .menue{position:fixed;inset:var(--kopf-h) 0 0;display:flex;flex-direction:column;justify-content:space-between;gap:36px;padding:clamp(20px,4vh,40px) var(--rand) calc(28px + env(safe-area-inset-bottom));overflow-y:auto;overscroll-behavior:contain;background:rgba(11,11,12,.94);-webkit-backdrop-filter:blur(18px) saturate(1.1);backdrop-filter:blur(18px) saturate(1.1);opacity:0;transition:opacity .3s var(--ease)}
 .menue.ist-offen{opacity:1}
+.menue[hidden]{display:none}
 /* Weichzeichner des Headers auf einem Pseudo-Element: backdrop-filter direkt auf .kopf würde ihn zum
    Bezugsrahmen des fixierten Overlays machen (Overlay wäre dann nur so hoch wie der Header) */
 .kopf.menue-aktiv{box-shadow:0 1px 0 var(--linie)}
